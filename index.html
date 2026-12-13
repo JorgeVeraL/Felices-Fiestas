@@ -181,77 +181,173 @@
       <div class="reyes-frame"><img class="reyes-img" src="assets/img/reyes-magos.svg" alt="Los tres Reyes Magos con sus regalos"></div>
     </section>
 
-    <!-- ============ Mensaje del anfitrión (opcional) ============ -->
-    <section class="block host reveal" id="host">
-      <div class="frame">
-        <h3 class="foil" data-bind="anfTitulo">Un mensaje para ustedes</h3>
-        <button class="play" id="btn-host" type="button" aria-pressed="false" aria-label="Escuchar mensaje">
-          <span class="play-icon" aria-hidden="true"></span>
-        </button>
-        <div class="host-wish">
-  <div class="frost-frame">
-<!-- Onda de audio -->
-<div class="wave" aria-hidden="true">
-  <i></i><i></i><i></i><i></i><i></i>
-  <i></i><i></i><i></i>
-</div>
+    
+<!-- ============ Mensaje del anfitrión ============ -->
+<section class="block host reveal" id="host">
+  <div class="host-stage">
 
-<p class="play-label" id="host-label">
-  Escuchar mensaje
-</p>
-
-<!-- Contenedor vacío; no mostrará frases del burrito -->
-<div class="lines" id="host-lines" hidden></div>
-
-<audio id="host-audio" preload="metadata"></audio>
-    <!-- Corona navideña -->
-    <div class="christmas-wreath" aria-hidden="true">
-      <div class="wreath-ring"></div>
-
-      <!-- Hojas de la corona -->
-      <div class="wreath-leaves"></div>
-
-      <!-- Nochebuena superior -->
-      <div class="poinsettia flower-top">
-        <span class="petals petals-back"></span>
-        <span class="petals petals-front"></span>
-        <span class="flower-center"></span>
-      </div>
-
-      <!-- Nochebuena inferior -->
-      <div class="poinsettia flower-bottom">
-        <span class="petals petals-back"></span>
-        <span class="petals petals-front"></span>
-        <span class="flower-center"></span>
-      </div>
-
-      <!-- Moño -->
-      <div class="wreath-bow">
-        <span></span>
-        <span></span>
-        <i></i>
-      </div>
+    <div class="host-decor host-decor-top" aria-hidden="true">
+      ✦ ❄ ✧ ❄ ✦
     </div>
 
-    <div class="wish-content">
-      <span class="wish-small">Con todo nuestro cariño</span>
+    <article class="host-card">
 
-      <p>
-        Les deseamos una Navidad llena de
-        <strong>amor, paz y bendiciones.</strong>
-      </p>
+      <div class="host-card-border" aria-hidden="true"></div>
 
-      <span class="wish-stars">✦ ❄ ✦</span>
+      <div class="host-heading">
+        <span class="host-eyebrow">Una Navidad para compartir</span>
+        <span class="host-heading-star" aria-hidden="true">✧</span>
+
+        <h3 class="host-title foil" data-bind="anfTitulo">
+          Un mensaje para ustedes
+        </h3>
+
+        <p class="host-intro">
+          Hay palabras que hacen más especial esta celebración.
+        </p>
+      </div>
+
+      <div class="host-scene">
+
+        <!-- Santa Claus ilustrado -->
+        <div class="host-santa" aria-hidden="true">
+          <svg viewBox="0 0 220 220" role="presentation">
+            <defs>
+              <linearGradient id="santaRed" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e34b50"/>
+                <stop offset="1" stop-color="#851522"/>
+              </linearGradient>
+              <linearGradient id="santaGold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff0b5"/>
+                <stop offset="1" stop-color="#c08a32"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Halo -->
+            <circle cx="110" cy="108" r="94" fill="#e4bd66" opacity=".10"/>
+            <circle cx="110" cy="108" r="82" fill="none"
+                    stroke="#d8b25a" stroke-opacity=".35"
+                    stroke-width="1.5" stroke-dasharray="3 7"/>
+
+            <!-- Cuerpo -->
+            <path d="M43 207 Q48 145 110 143 Q172 145 177 207Z"
+                  fill="url(#santaRed)" stroke="#d8b25a" stroke-width="2"/>
+            <path d="M83 151 Q110 164 137 151 L151 207 H69Z"
+                  fill="#fff1d9"/>
+
+            <!-- Cuello -->
+            <path d="M82 137 Q110 157 138 137 L132 162 Q110 177 88 162Z"
+                  fill="#f3d7b5"/>
+
+            <!-- Cara -->
+            <ellipse cx="110" cy="102" rx="52" ry="57" fill="#f1c9a5"/>
+
+            <!-- Orejas -->
+            <ellipse cx="59" cy="108" rx="9" ry="15" fill="#eab78f"/>
+            <ellipse cx="161" cy="108" rx="9" ry="15" fill="#eab78f"/>
+
+            <!-- Barba -->
+            <path d="M61 112 Q61 166 110 171 Q159 166 159 112
+                     Q147 137 133 131 Q110 153 87 131 Q73 137 61 112Z"
+                  fill="#fff8eb" stroke="#e6d8c4" stroke-width="2"/>
+
+            <!-- Bigote -->
+            <path d="M109 116 Q92 100 77 112 Q85 132 105 126
+                     Q110 124 110 119 Q115 124 120 126
+                     Q140 132 147 112 Q128 100 111 116Z"
+                  fill="#fff8eb"/>
+
+            <!-- Nariz -->
+            <ellipse cx="110" cy="111" rx="7" ry="5.5" fill="#c87969"/>
+
+            <!-- Ojos -->
+            <ellipse cx="91" cy="95" rx="3.2" ry="4" fill="#513a31"/>
+            <ellipse cx="129" cy="95" rx="3.2" ry="4" fill="#513a31"/>
+
+            <!-- Cejas -->
+            <path d="M80 84 Q91 78 101 85 M119 85 Q130 78 140 84"
+                  fill="none" stroke="#fff8eb" stroke-width="6"
+                  stroke-linecap="round"/>
+
+            <!-- Gorro -->
+            <path d="M59 79 Q66 14 125 27 Q151 32 161 78
+                     Q128 59 105 65 Q82 68 59 79Z"
+                  fill="url(#santaRed)" stroke="#8b1723" stroke-width="2"/>
+            <path d="M57 76 Q110 55 163 76 Q171 87 160 94
+                     Q110 77 60 94 Q48 88 57 76Z"
+                  fill="#fff8eb" stroke="#e4d8c8" stroke-width="2"/>
+            <circle cx="151" cy="29" r="15" fill="#fff8eb"/>
+            <circle cx="151" cy="29" r="6" fill="#eee1cd"/>
+
+            <!-- Botones -->
+            <circle cx="110" cy="180" r="4" fill="url(#santaGold)"/>
+            <circle cx="110" cy="196" r="4" fill="url(#santaGold)"/>
+
+            <!-- Estrellitas -->
+            <path d="M29 50 L33 61 L44 65 L33 69 L29 80 L25 69 L14 65 L25 61Z"
+                  fill="#f5d77d"/>
+            <path d="M187 111 L190 119 L198 122 L190 125 L187 133 L184 125 L176 122 L184 119Z"
+                  fill="#f5d77d"/>
+          </svg>
+        </div>
+
+        <div class="host-speech">
+          <span class="host-speech-label">Un saludo muy especial</span>
+          <p>
+            La Navidad se disfruta más cuando compartimos
+            momentos con las personas que queremos.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="host-audio-panel">
+
+        <span class="host-audio-caption">
+          <span class="host-audio-dot"></span>
+          MENSAJE DE LOS PADRINOS
+        </span>
+
+        <button
+          class="play"
+          id="btn-host"
+          type="button"
+          aria-pressed="false"
+          aria-label="Escuchar mensaje"
+        >
+          <span class="play-icon" aria-hidden="true"></span>
+        </button>
+
+        <p class="play-label" id="host-label" aria-live="polite">
+          Toca para escuchar nuestro mensaje
+        </p>
+
+        <div class="wave" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i>
+        </div>
+
+        <div class="lines" id="host-lines" hidden></div>
+
+        <audio id="host-audio" preload="metadata"></audio>
+      </div>
+
+      <div class="host-footer">
+        <span>❧</span>
+        <p>Con cariño, los padrinos del Niño Dios</p>
+        <span>❧</span>
+      </div>
+
+    </article>
+
+    <div class="host-decor host-decor-bottom" aria-hidden="true">
+      ✧ ✦ ❄ ✦ ✧
     </div>
 
   </div>
-</div>
-        <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <p class="play-label" id="host-label">Escuchar mensaje</p>
-        <div class="lines" id="host-lines"></div>
-        <audio id="host-audio" preload="metadata"></audio>
-      </div>
-    </section>
+</section>
+
 
 
 
