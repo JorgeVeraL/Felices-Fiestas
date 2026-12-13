@@ -7,7 +7,7 @@ App.Config = {
   titulo: "Padrinos del Niño Dios",
   familia: "Fam. Vera Lazaro",
   saludo: "les deseamos felices fiestas",
-  agradecimiento: "Gracias por acompañarnos a celebrar la llegada del Niño Jesús",
+  agradecimiento: "Gracias por acompañarnos a celebrar la llegada del Niño Jesús, incluso cuando los horarios cambian.",
 
   fecha: {
     iso: "2026-12-24",      // fecha real (para la cuenta regresiva)
@@ -28,14 +28,15 @@ App.Config = {
   whatsapp: "525655175932",
   telefono: "9511901499",
   telefonoVisible: "951 190 14 99",
-  mensaje: "¡Hola! Somos los invitados y confirmamos nuestra asistencia a la celebración del Niño Dios, nos vemos el 24 de diciembre Fam. Vera Lazaro. ¡Gracias por la invitación!"
+  mensaje: "¡Hola! Somos los invitados, vimos el cambio de horario y confirmamos nuestra asistencia a la celebración del Niño Dios, nos vemos el 24 de diciembre Fam. Vera Lazaro. ¡Gracias por la invitación!"
 },
 
   /* Frases del mensaje de bienvenida: las dice el burrito y el audio del anfitrión */
   mensajes: [
     "¡Tuki, tuki, tuki! Ya casi llegamos a San Andrés Zautla",
     "El Niño Jesús les manda bendiciones y felices fiestas",
-    "¡Qué alegría celebrar juntos estas fechas!"
+    "¡Qué alegría celebrar juntos estas fechas!",
+    "Ya no cambien los horariooooos"
   ],
 
   anfitrion: {
